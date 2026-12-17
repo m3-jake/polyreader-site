@@ -199,11 +199,17 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; font-family:
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--card); padding: 12px;
   font: .82rem/1.5 var(--mono); border: 2px solid var(--line); box-shadow: 4px 4px 0 var(--violet); }
 ul { padding-left: 1.3em; }
+
+.staleness { display: inline-block; margin: 10px 0 0; padding: 6px 10px;
+  font: 700 .78rem/1.35 var(--mono); letter-spacing: .04em; color: var(--t-yellow);
+  border: 2px solid var(--t-yellow); background: rgba(255, 225, 77, .08); }
+
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; padding: 0; list-style: none; }
 .chip { display: inline-block; font: 700 .7rem/1.2 var(--mono); letter-spacing: .08em;
   text-transform: uppercase; padding: 4px 8px; border: 2px solid currentColor; }
 .chip.k-symbolic, .chip.m-random { color: var(--t-mag); }
-.chip.k-fact, .chip.m-data, .chip.k-chart, .chip.k-sky { color: var(--t-cyan); }
+.chip.k-fact, .chip.m-data, .chip.k-chart { color: var(--t-cyan); }
+.chip.k-sky { color: var(--t-yellow); }
 .chip.k-forecast, .chip.m-hybrid { color: var(--t-orange); }
 .chip.k-note, .chip.k-label, .chip.k-text { color: var(--t-lime); }
 .chip.k-warn { color: var(--warn); }
@@ -281,6 +287,7 @@ ul { padding-left: 1.3em; }
   padding: 8px 10px; background: var(--card); border-left: 3px solid var(--line); }
 .interp li.k-symbolic { border-left-color: var(--magenta); }
 .interp li.k-fact { border-left-color: var(--cyan); }
+.interp li.k-sky { border-left-color: var(--yellow); }
 .interp li.k-forecast { border-left-color: var(--orange); }
 .interp li .chip { margin-top: 1px; }
 .seal { font: .8rem/1.5 var(--mono); }
@@ -345,6 +352,7 @@ svg.sig { display: inline-block; vertical-align: -4px; overflow: visible; }
 </div>
 <p class="crumbs"><a href="../index.html">home</a> / <a href="index.html">readings</a> / Trader&#39;s Spread</p>
 <p class="muted">Journal page. Symbolic, not a forecast.</p>
+<p class="muted">Public third-party wallet page. The address can re-identify this trader on Polymarket. Kept as an example only; not advice. See the <a href="../privacy.html">privacy note</a>.</p>
 
 <div class="box">
 <ul class="chips" aria-label="Reading labels">
@@ -535,6 +543,6 @@ svg.sig { display: inline-block; vertical-align: -4px; overflow: visible; }
 <p class="muted">Kept with the page, not for sharing: <a href="traders_spread_v1-data-0xe74995389bfc1c24ca656e6c2502c1fca757f771-20261120T060607741211Z.svg">traders_spread_v1-data-0xe74995389bfc1c24ca656e6c2502c1fca757f771-20261120T060607741211Z.svg</a></p>
 <img class="share" src="traders_spread_v1-data-0xe74995389bfc1c24ca656e6c2502c1fca757f771-20261120T060607741211Z.svg" alt="Page image: Trader&#39;s Spread 0xe749…f771" width="1200" height="630" loading="lazy" decoding="async">
 </main>
-<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers.</p></footer>
+<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers. <a href="../privacy.html">Privacy note</a>.</p></footer>
 </body>
 </html>

@@ -199,11 +199,17 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; font-family:
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--card); padding: 12px;
   font: .82rem/1.5 var(--mono); border: 2px solid var(--line); box-shadow: 4px 4px 0 var(--violet); }
 ul { padding-left: 1.3em; }
+
+.staleness { display: inline-block; margin: 10px 0 0; padding: 6px 10px;
+  font: 700 .78rem/1.35 var(--mono); letter-spacing: .04em; color: var(--t-yellow);
+  border: 2px solid var(--t-yellow); background: rgba(255, 225, 77, .08); }
+
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; padding: 0; list-style: none; }
 .chip { display: inline-block; font: 700 .7rem/1.2 var(--mono); letter-spacing: .08em;
   text-transform: uppercase; padding: 4px 8px; border: 2px solid currentColor; }
 .chip.k-symbolic, .chip.m-random { color: var(--t-mag); }
-.chip.k-fact, .chip.m-data, .chip.k-chart, .chip.k-sky { color: var(--t-cyan); }
+.chip.k-fact, .chip.m-data, .chip.k-chart { color: var(--t-cyan); }
+.chip.k-sky { color: var(--t-yellow); }
 .chip.k-forecast, .chip.m-hybrid { color: var(--t-orange); }
 .chip.k-note, .chip.k-label, .chip.k-text { color: var(--t-lime); }
 .chip.k-warn { color: var(--warn); }
@@ -281,6 +287,7 @@ ul { padding-left: 1.3em; }
   padding: 8px 10px; background: var(--card); border-left: 3px solid var(--line); }
 .interp li.k-symbolic { border-left-color: var(--magenta); }
 .interp li.k-fact { border-left-color: var(--cyan); }
+.interp li.k-sky { border-left-color: var(--yellow); }
 .interp li.k-forecast { border-left-color: var(--orange); }
 .interp li .chip { margin-top: 1px; }
 .seal { font: .8rem/1.5 var(--mono); }
@@ -476,18 +483,18 @@ svg.sig { display: inline-block; vertical-align: -4px; overflow: visible; }
 <section>
 <h3>Opening chart (convention: accepting_orders / created; symbolic context, not evidence)</h3><ul>
 <li class="k-note"><span class="chip k-note">note</span><span>Chart facts describe the sky at the market&#39;s published opening timestamps. No astrology result qualifies as evidence for them.</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_birth = 2025-09-29T22:24:25+00:00 UTC (verified_instant) (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_sun_sign = libra tropical sign (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_moon_sign = capricorn tropical sign (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_moon_phase = first quarter phase name (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_moon_phase_deg = 89.3 degrees (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_accepting_orders_mercury_retrograde = False flag (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_birth = 2025-09-29T13:23:19.152108+00:00 UTC (verified_instant) (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_sun_sign = libra tropical sign (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_moon_sign = capricorn tropical sign (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_moon_phase = first quarter phase name (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_moon_phase_deg = 85.09 degrees (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
-<li class="k-fact"><span class="chip k-fact">fact</span><span>chart_created_mercury_retrograde = False flag (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_birth = 2025-09-29T22:24:25+00:00 UTC (verified_instant) (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_sun_sign = libra tropical sign (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_moon_sign = capricorn tropical sign (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_moon_phase = first quarter phase name (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_moon_phase_deg = 89.3 degrees (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_accepting_orders_mercury_retrograde = False flag (source: chart (convention: accepting_orders); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma acceptingOrdersTimestamp, observed 2025-09-29T22:24:25+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_birth = 2025-09-29T13:23:19.152108+00:00 UTC (verified_instant) (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_sun_sign = libra tropical sign (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_moon_sign = capricorn tropical sign (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_moon_phase = first quarter phase name (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_moon_phase_deg = 85.09 degrees (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
+<li class="k-sky"><span class="chip k-sky">sky</span><span>chart_created_mercury_retrograde = False flag (source: chart (convention: created); polyreader.ephemeris (skyfield, de421, tropical, geocentric apparent); birth from Gamma createdAt, observed 2025-09-29T13:23:19.152108+00:00)</span></li>
 </ul>
 </section>
 <section>
@@ -542,6 +549,6 @@ svg.sig { display: inline-block; vertical-align: -4px; overflow: visible; }
 <p class="muted">Kept with the page, not for sharing: <a href="asset_v1-data-616902-20261120T060737691682Z-8531e890f4ec.svg">asset_v1-data-616902-20261120T060737691682Z-8531e890f4ec.svg</a></p>
 <img class="share" src="asset_v1-data-616902-20261120T060737691682Z-8531e890f4ec.svg" alt="Page image: Will no Fed rate cuts happen in 2026?" width="1200" height="630" loading="lazy" decoding="async">
 </main>
-<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers.</p></footer>
+<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers. <a href="../privacy.html">Privacy note</a>.</p></footer>
 </body>
 </html>

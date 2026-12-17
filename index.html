@@ -198,11 +198,17 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; font-family:
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--card); padding: 12px;
   font: .82rem/1.5 var(--mono); border: 2px solid var(--line); box-shadow: 4px 4px 0 var(--violet); }
 ul { padding-left: 1.3em; }
+
+.staleness { display: inline-block; margin: 10px 0 0; padding: 6px 10px;
+  font: 700 .78rem/1.35 var(--mono); letter-spacing: .04em; color: var(--t-yellow);
+  border: 2px solid var(--t-yellow); background: rgba(255, 225, 77, .08); }
+
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; padding: 0; list-style: none; }
 .chip { display: inline-block; font: 700 .7rem/1.2 var(--mono); letter-spacing: .08em;
   text-transform: uppercase; padding: 4px 8px; border: 2px solid currentColor; }
 .chip.k-symbolic, .chip.m-random { color: var(--t-mag); }
-.chip.k-fact, .chip.m-data, .chip.k-chart, .chip.k-sky { color: var(--t-cyan); }
+.chip.k-fact, .chip.m-data, .chip.k-chart { color: var(--t-cyan); }
+.chip.k-sky { color: var(--t-yellow); }
 .chip.k-forecast, .chip.m-hybrid { color: var(--t-orange); }
 .chip.k-note, .chip.k-label, .chip.k-text { color: var(--t-lime); }
 .chip.k-warn { color: var(--warn); }
@@ -280,6 +286,7 @@ ul { padding-left: 1.3em; }
   padding: 8px 10px; background: var(--card); border-left: 3px solid var(--line); }
 .interp li.k-symbolic { border-left-color: var(--magenta); }
 .interp li.k-fact { border-left-color: var(--cyan); }
+.interp li.k-sky { border-left-color: var(--yellow); }
 .interp li.k-forecast { border-left-color: var(--orange); }
 .interp li .chip { margin-top: 1px; }
 .seal { font: .8rem/1.5 var(--mono); }
@@ -342,6 +349,7 @@ svg.sig { display: inline-block; vertical-align: -4px; overflow: visible; }
   <span>config <code>7c78896071cae241</code></span>
   <span>data as of 2026-11-20T06:38:25.054240+00:00</span>
 </div>
+<p class="staleness" role="status">Snapshot from Nov 20, 2026 — not live</p>
 <div class="box">
 <p>This is a personal instrument: the day page, the sky, the deck, and the readings already written. Cards and charts illustrate. They are not forecasts, and they are not a service for other people.</p>
 <p>Birth date 2001-01-22. Birth place Manhattan. Birth time is unknown, so the personal sky has no rising sign, no Midheaven, and no houses. The Moon is given by sign only.</p>
@@ -365,7 +373,7 @@ The snapshot is from that date, not a live feed.</p>
 <span class="body"><span class="title">The deck</span>
 <span class="sub">All 78 cards, filter by suit, flip for keywords.</span></span>
 </a></li>
-<li><a class="tile" href="readings/index.html"><span class="band"><span>Readings</span><span>11</span></span>
+<li><a class="tile" href="readings/index.html"><span class="band"><span>Readings</span><span>6</span></span>
 <span class="body"><span class="title">Journal</span>
 <span class="sub">Readings already on the record, misses included.</span></span>
 </a></li>
@@ -380,15 +388,15 @@ The snapshot is from that date, not a live feed.</p>
 <div class="scroll"><table>
 <tr><th>experiment</th><th>family</th><th>spec</th><th>status</th><th class="n">runs</th><th>last state</th></tr>
 <tr><td><a href="cards/SYN01_lunar_synthetic_v1.html">SYN01_lunar_synthetic_v1</a> <span class="warn">(synthetic)</span></td>
-<td>synthetic_lunar</td><td class="mono">2a70f00891cd</td><td>run</td><td class="n">97</td><td>exploratory</td></tr>
+<td>synthetic_lunar</td><td class="mono">2a70f00891cd</td><td>run</td><td class="n">97</td><td>exploratory — synthetic pipeline check, not a market finding</td></tr>
 <tr><td><a href="cards/H09_market_opening_chart_v1.html">H09_market_opening_chart_v1</a></td>
-<td>entity_chart</td><td class="mono">96cab799006c</td><td>run</td><td class="n">3</td><td>underpowered</td></tr>
+<td>entity_chart</td><td class="mono">96cab799006c</td><td>run</td><td class="n">3</td><td>underpowered — too few episodes to judge</td></tr>
 <tr><td><a href="cards/H01_lunar_phase_v1.html">H01_lunar_phase_v1</a></td>
-<td>lunar_phase</td><td class="mono">f4f2e97184ed</td><td>run</td><td class="n">1</td><td>underpowered</td></tr>
+<td>lunar_phase</td><td class="mono">f4f2e97184ed</td><td>run</td><td class="n">1</td><td>underpowered — too few episodes to judge</td></tr>
 <tr><td><a href="cards/H01_lunar_phase_v2.html">H01_lunar_phase_v2</a></td>
-<td>lunar_phase</td><td class="mono">9ef827fd8330</td><td>run</td><td class="n">1</td><td>underpowered</td></tr>
+<td>lunar_phase</td><td class="mono">9ef827fd8330</td><td>run</td><td class="n">1</td><td>underpowered — too few episodes to judge</td></tr>
 <tr><td><a href="cards/H09_market_opening_chart_v2.html">H09_market_opening_chart_v2</a></td>
-<td>entity_chart</td><td class="mono">37a964dac09d</td><td>run</td><td class="n">1</td><td>no_effect_detected</td></tr>
+<td>entity_chart</td><td class="mono">37a964dac09d</td><td>run</td><td class="n">1</td><td>no_effect_detected — discovery measured null</td></tr>
 </table></div>
 
 <h2>Kept pages</h2>
@@ -396,6 +404,6 @@ The snapshot is from that date, not a live feed.</p>
 <li><a href="coverage.html">Local store counts</a></li>
 <li><a href="cards/H01_lunar_phase_v1.html">Notebook H01_lunar_phase_v1</a></li><li><a href="cards/H01_lunar_phase_v2.html">Notebook H01_lunar_phase_v2</a></li><li><a href="cards/H09_market_opening_chart_v1.html">Notebook H09_market_opening_chart_v1</a></li><li><a href="cards/H09_market_opening_chart_v2.html">Notebook H09_market_opening_chart_v2</a></li><li><a href="cards/SYN01_lunar_synthetic_v1.html">Notebook SYN01_lunar_synthetic_v1</a></li></ul>
 </main>
-<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers.</p></footer>
+<footer class="honesty"><p>Personal instrument. Readings are symbolic: cards and charts illustrate measured data and are not forecasts. No experiment in the ledger has shown predictive evidence. Pages stay local, with no trackers. <a href="privacy.html">Privacy note</a>.</p></footer>
 </body>
 </html>
